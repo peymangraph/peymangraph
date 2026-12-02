@@ -143,22 +143,22 @@ I am pursuing an **M.S. in Artificial Intelligence (in progress)** through the U
 
 ## Educational AI & Software Engineering Projects
 
-Completed Udacity educational projects demonstrating practical work across deep learning, agentic AI, data science, autonomous systems and responsible AI. All projects listed below have received a passing assessment, as reported by the learner.
+Completed Udacity educational projects demonstrating practical work across deep learning, agentic AI, data science, autonomous systems and responsible AI.
 
-| Project | Short description | Status |
-| --- | --- | --- |
-| **Transformers for Movie Review Sentiment Analysis** | Transformer-based natural language processing for classifying movie reviews by sentiment. | Passed |
-| **OmniTrainer: Multimodal Customer Service Trainer** | Multimodal AI for customer-service training, combining conversational interactions with content moderation and evaluation. | Passed |
-| **AgentsVille Trip Planner: A Multi-Agent Travel Assistant System** | Coordinated specialized AI agents to develop personalized travel plans and itineraries. | Passed |
-| **AI-Powered Agentic Workflow for Project Management** | Specialized LLM agents for requirements analysis, user stories, feature planning, task decomposition, routing and evaluation. | Passed |
-| **The Beaver's Choice Paper Company needs your help!** | AI-assisted paper-company operations, combining agentic workflows with business information and customer requests. | Passed |
-| **NASA Mission Intelligence: Developing a RAG-Based Chat System** | Retrieval-augmented question answering over NASA mission documents using embeddings, ChromaDB and response evaluation. | Passed |
-| **A Data-Driven Approach to AI and Python** | Python-based data cleaning, transformation, exploratory analysis and visualization to prepare data for machine learning. | Passed |
-| **Teaching an LLM to Count!** | Fine-tuning a language model for precise letter-counting tasks using reinforcement learning and parameter-efficient adaptation (GRPO and LoRA). | Passed |
-| **Project: Market Research Agent** | AI-powered research agent for gathering, analyzing and synthesizing market information into actionable insights. | Passed |
-| **Joy Ride** | Introductory autonomous-vehicle programming project exploring self-driving car control and simulation concepts. | Passed |
-| **AI Ethics for Personalized Budget Prediction** | Responsible AI applied to personalized budget prediction, with attention to fairness, privacy and ethical implications. | Passed |
-| **Build a Sudoku Solver** | Constraint satisfaction and search techniques for solving Sudoku puzzles, including constraint propagation and backtracking. | Passed |
+| Project | Short description |
+| --- | --- |
+| **Transformers for Movie Review Sentiment Analysis** | Transformer-based natural language processing for classifying movie reviews by sentiment. |
+| **OmniTrainer: Multimodal Customer Service Trainer** | Multimodal AI for customer-service training, combining conversational interactions with content moderation and evaluation. |
+| **AgentsVille Trip Planner: A Multi-Agent Travel Assistant System** | Coordinated specialized AI agents to develop personalized travel plans and itineraries. |
+| **AI-Powered Agentic Workflow for Project Management** | Specialized LLM agents for requirements analysis, user stories, feature planning, task decomposition, routing and evaluation. |
+| **The Beaver's Choice Paper Company needs your help!** | AI-assisted paper-company operations, combining agentic workflows with business information and customer requests. |
+| **NASA Mission Intelligence: Developing a RAG-Based Chat System** | Retrieval-augmented question answering over NASA mission documents using embeddings, ChromaDB and response evaluation. |
+| **A Data-Driven Approach to AI and Python** | Python-based data cleaning, transformation, exploratory analysis and visualization to prepare data for machine learning. |
+| **Teaching an LLM to Count!** | Fine-tuning a language model for precise letter-counting tasks using reinforcement learning and parameter-efficient adaptation (GRPO and LoRA). |
+| **Project: Market Research Agent** | AI-powered research agent for gathering, analyzing and synthesizing market information into actionable insights. |
+| **Joy Ride** | Introductory autonomous-vehicle programming project exploring self-driving car control and simulation concepts. |
+| **AI Ethics for Personalized Budget Prediction** | Responsible AI applied to personalized budget prediction, with attention to fairness, privacy and ethical implications. |
+| **Build a Sudoku Solver** | Constraint satisfaction and search techniques for solving Sudoku puzzles, including constraint propagation and backtracking. |
 
 ## Certificates & Credentials
 

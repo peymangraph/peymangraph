@@ -145,11 +145,11 @@ I am pursuing an **M.S. in Artificial Intelligence (in progress)** through the U
 
 | Year | Credential | Issuer | Verification |
 | --- | --- | --- | --- |
-| 2026 | **Udacity Certificate (title pending verification)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/88922cee-9ac8-11f1-a5e5-5f7f69c03c04) |
-| 2026 | **Udacity Certificate (title pending verification)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/bae0bc54-9764-11f1-89e7-6fe03be35666) |
-| 2026 | **Udacity Certificate (title pending verification)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/8acdb022-971d-11f1-950f-1763302f79c0) |
-| 2026 | **Udacity Certificate (title pending verification)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/5675b424-a75c-11f1-9962-73411dd2c7b1) |
-| 2026 | **Udacity Certificate (title pending verification)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/02b255e2-9760-11f1-8d08-d779913f94fd) |
+| 2026 | **Deep Learning** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/88922cee-9ac8-11f1-a5e5-5f7f69c03c04) |
+| 2026 | **Statistics for Data Analysis** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/bae0bc54-9764-11f1-89e7-6fe03be35666) |
+| 2026 | **Master's Degree in AI Capstone (QIAIP)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/8acdb022-971d-11f1-950f-1763302f79c0) |
+| 2026 | **Data Analyst** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/5675b424-a75c-11f1-9962-73411dd2c7b1) |
+| 2026 | **AI Programming with Python** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/02b255e2-9760-11f1-8d08-d779913f94fd) |
 | 2026 | **Generative AI** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/c5296d08-975c-11f1-b309-6b96c3e94867) |
 | 2026 | **CITI Program Training Certificate** | CITI Program | [View Certificate](https://www.citiprogram.org/verify/?w3d68e21d-fad2-45c6-821e-1acd1d2af231-79751903) |
 | 2026 | **Multi-Agent Systems** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/9fe034ce-8f0e-11f1-a0c8-17e1f3af5085) |

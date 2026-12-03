@@ -164,6 +164,7 @@ Completed Udacity educational projects demonstrating practical work across deep 
 
 | Year | Credential | Issuer | Verification |
 | --- | --- | --- | --- |
+| 2026 | **Introduction to Machine Learning with PyTorch** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/021bddb0-deeb-11f1-9d95-6f79f68f92dd) |
 | 2026 | **Deep Learning** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/88922cee-9ac8-11f1-a5e5-5f7f69c03c04) |
 | 2026 | **Statistics for Data Analysis** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/bae0bc54-9764-11f1-89e7-6fe03be35666) |
 | 2026 | **Master's Degree in AI Capstone (QIAIP)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/8acdb022-971d-11f1-950f-1763302f79c0) |

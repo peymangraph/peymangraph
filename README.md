@@ -164,6 +164,7 @@ Completed Udacity educational projects demonstrating practical work across deep 
 
 | Year | Credential | Issuer | Verification |
 | --- | --- | --- | --- |
+| 2026 | **Agentic AI Engineer with LangChain and LangGraph** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/cd6290af-dd60-476e-b36f-10b9660cf5b5) |
 | 2026 | **AI for Healthcare** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/b6efa052-b5f9-11f1-8d3f-c7fba5ca7b06) |
 | 2026 | **Introduction to Machine Learning with PyTorch** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/021bddb0-deeb-11f1-9d95-6f79f68f92dd) |
 | 2026 | **Deep Learning** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/88922cee-9ac8-11f1-a5e5-5f7f69c03c04) |

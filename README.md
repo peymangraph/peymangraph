@@ -164,6 +164,7 @@ Completed Udacity educational projects demonstrating practical work across deep 
 
 | Year | Credential | Issuer | Verification |
 | --- | --- | --- | --- |
+| 2026 | **Flying Car and Autonomous Flight Engineer** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/77556298-9780-11f1-a593-974079b6bd75) |
 | 2026 | **Model Context Protocol (MCP)** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/ec3f6e5a-2219-4a25-9590-11f047e89ff9) |
 | 2026 | **Agentic AI Engineer with LangChain and LangGraph** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/cd6290af-dd60-476e-b36f-10b9660cf5b5) |
 | 2026 | **AI for Healthcare** | Udacity | [View Certificate](https://www.udacity.com/certificate/e/b6efa052-b5f9-11f1-8d3f-c7fba5ca7b06) |
